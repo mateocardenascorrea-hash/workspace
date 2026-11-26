@@ -1,0 +1,29 @@
+// Con let: la reasignación funciona sin problemas
+let puntaje = 10;
+console.log("Valor inicial:", puntaje);   // 10
+
+puntaje = 20;
+console.log("Primer cambio:", puntaje);   // 20
+
+puntaje = 30;
+console.log("Segundo cambio:", puntaje);  // 30
+
+// Con const: la reasignación lanza un error
+const PI = 3.14;
+console.log("Valor inicial:", PI);        // 3.14
+
+try {
+  PI = 3.1416;  // TypeError: Assignment to constant variable.
+} catch (error) {
+  console.log("Error:", error.message);
+}
+
+console.log("Valor final de PI:", PI);    // 3.14 (no cambió)
+
+/*
+  OBSERVACIÓN:
+  - `let` permite reasignar el valor tantas veces como se quiera.
+  - `const` no permite reasignar: al intentarlo, JavaScript lanza un
+    TypeError ("Assignment to constant variable") y el valor original
+    se mantiene intacto.
+*/

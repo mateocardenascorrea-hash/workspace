@@ -1,0 +1,28 @@
+let a = 10;
+let b = 7;
+
+console.log("a =", a, "| b =", b);
+console.log("a == b:", a == b);     // false
+console.log("a === b:", a === b);   // false
+console.log("a != b:", a != b);     // true
+console.log("a !== b:", a !== b);   // true
+console.log("a > b:", a > b);       // true
+console.log("a < b:", a < b);       // false
+console.log("a >= b:", a >= b);     // true
+console.log("a <= b:", a <= b);     // false
+
+// Comparación entre number y string
+console.log("5 == '5':", 5 == "5");     // true
+console.log("5 === '5':", 5 === "5");   // false
+
+/*
+  OBSERVACIÓN:
+  - `==` (igualdad débil) compara solo el valor y, si los tipos son
+    distintos, aplica coerción: convierte "5" a número antes de comparar,
+    por eso devuelve true.
+  - `===` (igualdad estricta) compara valor Y tipo, sin convertir nada.
+    Como 5 es number y "5" es string, devuelve false.
+  - Lo mismo aplica a `!=` (débil) y `!==` (estricta).
+  - Buena práctica: usar siempre `===` y `!==` para evitar resultados
+    inesperados por coerción.
+*/

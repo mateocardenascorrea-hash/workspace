@@ -1,0 +1,25 @@
+let x = "Soy global";
+
+{
+  let y = "Soy local del bloque";
+  console.log("Dentro del bloque - x:", x);  // Soy global
+  console.log("Dentro del bloque - y:", y);  // Soy local del bloque
+}
+
+console.log("Fuera del bloque - x:", x);     // Soy global
+
+try {
+  console.log("Fuera del bloque - y:", y);   // ReferenceError: y is not defined
+} catch (error) {
+  console.log("Error:", error.message);
+}
+
+/*
+  OBSERVACIÓN:
+  - `x` se declaró fuera del bloque, por lo que es accesible tanto
+    fuera como dentro de él (los bloques pueden ver las variables
+    del ámbito exterior).
+  - `y` se declaró con `let` dentro de { }, así que tiene alcance de
+    bloque: solo existe entre esas llaves. Al salir del bloque, deja
+    de estar disponible y acceder a ella lanza un ReferenceError.
+*/

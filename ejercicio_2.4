@@ -1,0 +1,29 @@
+let contador = 10;
+console.log("Valor inicial:", contador);   // 10
+
+// Incremento postfijo (contador++): devuelve el valor ANTES de incrementar
+console.log("contador++:", contador++);    // 10 (imprime el valor viejo)
+console.log("Después de contador++:", contador);  // 11
+
+// Incremento prefijo (++contador): incrementa y DEVUELVE el valor nuevo
+console.log("++contador:", ++contador);    // 12 (imprime el valor ya incrementado)
+console.log("Después de ++contador:", contador);  // 12
+
+// Decremento postfijo (contador--): devuelve el valor ANTES de decrementar
+console.log("contador--:", contador--);    // 12 (imprime el valor viejo)
+console.log("Después de contador--:", contador);  // 11
+
+// Decremento prefijo (--contador): decrementa y DEVUELVE el valor nuevo
+console.log("--contador:", --contador);    // 10 (imprime el valor ya decrementado)
+console.log("Después de --contador:", contador);  // 10
+
+/*
+  OBSERVACIÓN:
+  - En ambos casos la variable termina incrementada (o decrementada) en 1.
+    La diferencia está en el valor que devuelve la expresión.
+  - Sufijo (x++ / x--): la expresión vale lo que tenía x ANTES del cambio.
+  - Prefijo (++x / --x): la expresión vale lo que tiene x DESPUÉS del cambio.
+  - Si el operador va solo en una línea (contador++;), no hay diferencia
+    práctica; solo importa cuando se usa dentro de otra expresión,
+    como un console.log o una asignación.
+*/

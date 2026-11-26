@@ -1,0 +1,16 @@
+let precio = "350";
+console.log("Original:", precio, "| typeof:", typeof precio);       // 350 | string
+
+// Paso 1: convertir a número y sumar 100
+let precioNumero = Number(precio);
+console.log("Como número:", precioNumero, "| typeof:", typeof precioNumero);  // 350 | number
+
+let total = precioNumero + 100;
+console.log("Después de sumar 100:", total);                        // 450
+
+// Paso 2: convertir a string y concatenar
+let totalTexto = String(total);
+console.log("Como string:", totalTexto, "| typeof:", typeof totalTexto);      // 450 | string
+
+let mensaje = totalTexto + " pesos colombianos";
+console.log("Mensaje final:", mensaje);                             // 450 pesos colombianos
